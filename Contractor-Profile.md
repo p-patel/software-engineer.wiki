@@ -17,6 +17,8 @@
 
 ## Development methods & practices
 	- oo concepts
+		- SOLID principles
+		- IoC
 		- interfaces vs. abstract classes
 	- design patterns - https://en.wikipedia.org/wiki/Design_Patterns
 		- understand patterns
