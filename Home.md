@@ -79,4 +79,7 @@
 ## Javascript frameworks
 	- react/redux
 
-## Contractor profile (to do)
+## Contractor profile
+GitHub profile
+
+LinkedIn profile
