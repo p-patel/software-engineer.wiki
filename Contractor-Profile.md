@@ -59,8 +59,9 @@
 		- architecture
 			- n-tier architecture
 	- asp.net core
-		- microservices
-		- importancne of await/async?
+		- architecture
+			- microservices
+		- importance of await/async?
 	- asp.net core mvc front-end
 		- architecture
 			- n-tier architecture
