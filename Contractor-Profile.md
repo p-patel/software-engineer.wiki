@@ -42,23 +42,29 @@
 			- https://stackify.com/top-deployment-tools-2018/
 
 ## .NET development
-	- strong c#
+	- C#
 		- abstract class vs. interfaces
 		- structs vs. classes
 		- generics
 		- type boxing/unboxing
-		- async/await/Task/Task<T> (heating food in the oven / 'await completion of X()')
-			- async void, async Task, async Task(T) cases (you can only await Tasks!)
+		- async/await/Task/Task<T> (heating food in the oven, 'await completion of X()')
+			- async void, async Task, async Task(T) cases (you can only await Task type)
 			- https://michd.me/blog/using-async-in-c-sharp-part-1/
 			- https://stackoverflow.com/questions/4844637/what-is-the-difference-between-concurrency-parallelism-and-asynchronous-methods
 			- https://stackoverflow.com/questions/27265818/does-the-use-of-async-await-create-a-new-thread
 			- http://blog.stephencleary.com/2013/11/there-is-no-thread.html
 		- extension methods
 		- delegate keyword
+	- asp.net mvc
+		- architecture
+			- n-tier architecture
 	- asp.net core
 		- microservices
 		- importancne of await/async?
-	- asp.net mvc front-end
+	- asp.net core mvc front-end
+		- architecture
+			- n-tier architecture
+			- onion architecture
 		- razor pages			
 	- web services - https://www.guru99.com/web-service-architecture.html
 		- rest (REpresentational State Transfer) api
