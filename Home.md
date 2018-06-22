@@ -1,0 +1,82 @@
+# Contractor Profile
+
+## Interviewing technique
+	- https://www.contractorcalculator.co.uk/common_interview_mistakes_contractors_make.aspx
+	- telephone interviews
+	- f2f interviews w/ technical test
+		- https://www.dailycodingproblem.com/blog/how-to-solve-a-hard-programming-interview-question/
+		- https://www.reddit.com/r/learnprogramming/comments/8dmxpm/whats_the_best_way_to_become_very_good_at/
+## Technical tests
+	- https://www.testdome.com/tests/c-sharp-online-test/18
+	- https://devskiller.com/coding-tests-category/netc/
+	- https://tests4geeks.com/c-sharp-online-test
+	- http://www.techbeamers.com/csharp-programming-test-questions-classes/
+		
+## Problem solving & algorithmics
+	- https://www.dailycodingproblem.com/blog
+	- https://www.shiftedup.com/2015/05/07/five-programming-problems-every-software-engineer-should-be-able-to-solve-in-less-than-1-hour
+	- big O / little O algorithm analysis
+
+## Development methods & practices
+	- oo concepts
+		- interfaces vs. abstract classes
+	- design patterns - https://en.wikipedia.org/wiki/Design_Patterns
+		- understand patterns
+			- creational
+				- abstract factory, builder, factory, prototype, singleton
+			- structural
+				- composite, adapter, proxy, repository, facade
+					- repository - https://www.infoworld.com/article/3107186/application-development/how-to-implement-the-repository-design-pattern-in-c.html
+			- behavioural
+				- specification, command
+			- facade
+## Agile development
+	- scrum
+	- kanban
+	- tdd
+		- unit testing
+		- integration testing
+			- https://www.wiliam.com.au/wiliam-blog/integration-testing-in-net
+	- agile methods
+	- ci/cd dev workflow
+		- demo workflow#
+		- deployment
+			- https://stackify.com/top-deployment-tools-2018/
+
+## .NET development
+	- strong c#
+		- abstract class vs. interfaces
+		- structs vs. classes
+		- generics
+		- type boxing/unboxing
+		- async/await/Task/Task<T> (heating food in the oven / 'await completion of X()')
+			- async void, async Task, async Task(T) cases (you can only await Tasks!)
+			- https://michd.me/blog/using-async-in-c-sharp-part-1/
+			- https://stackoverflow.com/questions/4844637/what-is-the-difference-between-concurrency-parallelism-and-asynchronous-methods
+			- https://stackoverflow.com/questions/27265818/does-the-use-of-async-await-create-a-new-thread
+			- http://blog.stephencleary.com/2013/11/there-is-no-thread.html
+		- extension methods
+		- delegate keyword
+	- asp.net core
+		- microservices
+		- importancne of await/async?
+	- asp.net mvc front-end
+		- razor pages			
+	- web services - https://www.guru99.com/web-service-architecture.html
+		- rest (REpresentational State Transfer) api
+		- SOAP
+	- entity framework
+	- sql server
+		- db schema versioning and migrations
+			- https://surfingthecode.com/5-ways-to-manage-database-schema-changes-in-.net/
+			- https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application
+			- flyway?
+	- linq
+	- docker	
+## Azure
+	- web roles, worker roles, devops techniques for automation
+
+## Javascript frameworks
+	- react/redux
+
+## Contractor profile (to do)
