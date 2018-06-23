@@ -9,6 +9,7 @@
 	- https://devskiller.com/coding-tests-category/netc/
 	- https://tests4geeks.com/c-sharp-online-test
 	- http://www.techbeamers.com/csharp-programming-test-questions-classes/
+	- https://www.toptal.com/c-sharp/interview-questions
 
 ## Contract analysis
 	- Duration & Realistic Deliverables
