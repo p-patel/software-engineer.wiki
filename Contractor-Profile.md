@@ -66,7 +66,7 @@
 			- http://blog.stephencleary.com/2013/11/there-is-no-thread.html
 		- extension methods
 		- delegate keyword
-		- iterators / yield
+		- iterators / return yield
 	- asp.net mvc
 		- architecture
 			- n-tier architecture
