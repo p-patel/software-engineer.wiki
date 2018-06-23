@@ -93,7 +93,7 @@
 			- https://surfingthecode.com/5-ways-to-manage-database-schema-changes-in-.net/
 			- https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application
 			- flyway?
-	- linq
+	- linq - Language INtegrated Querry
 	- docker	
 ## Azure
 	- web roles, worker roles, devops techniques for automation
