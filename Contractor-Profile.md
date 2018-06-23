@@ -9,7 +9,13 @@
 	- https://devskiller.com/coding-tests-category/netc/
 	- https://tests4geeks.com/c-sharp-online-test
 	- http://www.techbeamers.com/csharp-programming-test-questions-classes/
-		
+
+## Contract analysis
+	- Duration & Realistic Deliverables
+	- Identify team resources, structure, responsibilities, collaborations with externals
+	- Identify team weekly dev process, tech stack & tooling
+	- Identify personal KPI's being assessed
+
 ## Problem solving & algorithmics
 	- https://www.dailycodingproblem.com/blog
 	- https://www.shiftedup.com/2015/05/07/five-programming-problems-every-software-engineer-should-be-able-to-solve-in-less-than-1-hour
