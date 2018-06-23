@@ -12,6 +12,7 @@
 
 ## Contract analysis
 	- Duration & Realistic Deliverables
+		- What the main challenges to be solved - new features, refactor/efficiency, maintenance?
 	- Identify team resources, structure, responsibilities, collaborations with externals
 	- Identify team weekly dev process, tech stack & tooling
 	- Identify personal KPI's being assessed
