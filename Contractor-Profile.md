@@ -11,6 +11,9 @@
 	- http://www.techbeamers.com/csharp-programming-test-questions-classes/
 	- https://www.toptal.com/c-sharp/interview-questions
 	- http://www.hanselman.com/blog/WhatGreatNETDevelopersOughtToKnowMoreNETInterviewQuestions.aspx
+	- https://stackoverflow.com/questions/3681642/c-sharp-coding-interview-preparation
+	- https://stackoverflow.com/questions/2671457/looking-for-a-few-good-c-sharp-interview-problems
+	- http://www.techbeamers.com/csharp-coding-interview-questions-developers/
 
 ## Contract analysis
 	- Duration & Realistic Deliverables
