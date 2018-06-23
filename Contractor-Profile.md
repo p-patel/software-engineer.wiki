@@ -69,6 +69,7 @@
 			- http://blog.stephencleary.com/2013/11/there-is-no-thread.html
 		- extension methods
 		- delegate keyword
+		- lambda expressions
 		- iterators / return yield
 	- asp.net mvc
 		- architecture
