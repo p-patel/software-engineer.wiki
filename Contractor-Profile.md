@@ -10,6 +10,7 @@
 	- https://tests4geeks.com/c-sharp-online-test
 	- http://www.techbeamers.com/csharp-programming-test-questions-classes/
 	- https://www.toptal.com/c-sharp/interview-questions
+	- http://www.hanselman.com/blog/WhatGreatNETDevelopersOughtToKnowMoreNETInterviewQuestions.aspx
 
 ## Contract analysis
 	- Duration & Realistic Deliverables
