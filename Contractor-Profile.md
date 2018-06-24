@@ -1,3 +1,5 @@
+--remove notes/resources out of the doc and create just a contractor profile
+
 ## Interviewing technique
 	- https://www.contractorcalculator.co.uk/common_interview_mistakes_contractors_make.aspx
 	- telephone interviews
