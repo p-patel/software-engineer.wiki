@@ -44,6 +44,8 @@
 			- behavioural
 				- specification, command
 			- facade
+	- documentation
+		- Markdown
 ## Agile development
 	- scrum
 	- kanban
@@ -110,6 +112,5 @@
 	- react/redux
 
 ## Contractor profile
-GitHub profile
-
-LinkedIn profile
+	- GitHub profile
+	- LinkedIn profile
