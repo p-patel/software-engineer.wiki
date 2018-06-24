@@ -73,6 +73,12 @@
 		- delegate keyword
 		- lambda expressions
 		- iterators / return yield
+
+		- value/reference types
+		- type boxing/coercian
+		- public, protected, private, internal public, internal protected, sealed
+		- public double Calculate(Func<double, double>) - Func parameter
+
 	- asp.net mvc
 		- architecture
 			- n-tier architecture
