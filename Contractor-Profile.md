@@ -44,6 +44,8 @@
 			- behavioural
 				- specification, command
 			- facade
+			- CQRS
+				- https://martinfowler.com/bliki/CQRS.html
 	- documentation
 		- Markdown
 ## Agile development
