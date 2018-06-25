@@ -121,6 +121,7 @@
 
 ## Javascript frameworks
 	- react/redux
+	- https://www.robinwieruch.de/essential-react-libraries-framework/#react-authentication-database
 
 ## Contractor profile
 	- GitHub profile
