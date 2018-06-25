@@ -36,7 +36,8 @@
 		- SOLID principles
 			- dependency inversion
 				- https://www.red-gate.com/simple-talk/dotnet/net-framework/asp-net-mvc-resolve-or-inject-thats-the-issue/
-		- IoC
+				- https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-dependency-injection
+	- IoC
 		- interfaces vs. abstract classes
 	- design patterns - https://en.wikipedia.org/wiki/Design_Patterns
 		- understand patterns
