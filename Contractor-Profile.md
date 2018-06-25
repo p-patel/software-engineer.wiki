@@ -34,6 +34,8 @@
 ## Development methods & practices
 	- oo concepts
 		- SOLID principles
+			- dependency inversion
+				- https://www.red-gate.com/simple-talk/dotnet/net-framework/asp-net-mvc-resolve-or-inject-thats-the-issue/
 		- IoC
 		- interfaces vs. abstract classes
 	- design patterns - https://en.wikipedia.org/wiki/Design_Patterns
