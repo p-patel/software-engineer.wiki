@@ -84,6 +84,7 @@
 		- delegate keyword
 		- lambda expressions
 		- iterators / return yield
+		- null-coalescing operator
 		- named / optional arguments - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments
 
 		- value/reference types
