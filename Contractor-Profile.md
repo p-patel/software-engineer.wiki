@@ -130,6 +130,10 @@
 	- react/redux
 	- https://www.robinwieruch.de/essential-react-libraries-framework/#react-authentication-database
 
+## Test tools
+	- Soap UI
+	- Postman
+
 ## Contractor profile
 	- GitHub profile
 	- LinkedIn profile
