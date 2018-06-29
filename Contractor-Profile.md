@@ -90,6 +90,7 @@
 		- value/reference types
 		- type boxing/coercian
 		- modifiers - public, protected, private, internal public, internal protected, sealed, override, new
+			- https://softwareengineering.stackexchange.com/questions/245393/why-was-c-made-with-new-and-virtualoverride-keywords-unlike-java
 		- public double Calculate(Func<double, double>) - Func parameter
 
 	- asp.net mvc
