@@ -122,7 +122,10 @@
 			- https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application
 			- flyway?
 	- linq - Language INtegrated Querry
-	- docker	
+	- docker
+	- VS.NET
+		- Immediate Window
+
 ## Azure
 	- web roles, worker roles, devops techniques for automation
 
