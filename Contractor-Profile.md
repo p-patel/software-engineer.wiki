@@ -90,6 +90,7 @@
 		- value/reference types
 		- type boxing/coercian
 		- modifiers - public, protected, private, internal public, internal protected, sealed, override, new
+			- https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/knowing-when-to-use-override-and-new-keywords
 			- https://softwareengineering.stackexchange.com/questions/245393/why-was-c-made-with-new-and-virtualoverride-keywords-unlike-java
 			- https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/new-modifier
 		- public double Calculate(Func<double, double>) - Func parameter
