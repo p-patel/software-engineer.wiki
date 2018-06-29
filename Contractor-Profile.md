@@ -89,7 +89,7 @@
 
 		- value/reference types
 		- type boxing/coercian
-		- public, protected, private, internal public, internal protected, sealed
+		- modifiers - public, protected, private, internal public, internal protected, sealed, override, new
 		- public double Calculate(Func<double, double>) - Func parameter
 
 	- asp.net mvc
