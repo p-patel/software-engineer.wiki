@@ -116,6 +116,8 @@
 		- razor pages
 			- https://weblogs.asp.net/scottgu/asp-net-mvc-3-razor-s-and-lt-text-gt-syntax
 			- weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx
+		- responsive design pattern / SPA
+			- https://msdn.microsoft.com/en-gb/magazine/dn463786.aspx
 	- web services - https://www.guru99.com/web-service-architecture.html
 		- rest (REpresentational State Transfer) api
 		- SOAP
