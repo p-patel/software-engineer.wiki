@@ -103,6 +103,8 @@
 		- debugging / logging tools
 			- http://www.hanselman.com/blog/ELMAHErrorLoggingModulesAndHandlersForASPNETAndMVCToo.aspx
 			?- http://www.dotnetcurry.com/aspnet-mvc/1068/aspnet-mvc-exception-handling
+		- user management
+			- https://docs.microsoft.com/en-us/aspnet/mvc/overview/security/create-an-aspnet-mvc-5-web-app-with-email-confirmation-and-password-reset
 	- asp.net core
 		- architecture
 			- n-tier architecture
