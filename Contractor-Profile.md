@@ -113,6 +113,7 @@
 			- onion architecture
 			- microservices
 				- https://www.youtube.com/watch?v=CZ3wIuvmHeM
+			- https://www.youtube.com/watch?v=dC9vdQkU-xI
 		- importance of await/async?
 		- in-memory TestServer
 	- asp.net core mvc
