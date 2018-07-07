@@ -112,6 +112,7 @@
 			- n-tier architecture
 			- onion architecture
 			- microservices
+				- https://www.youtube.com/watch?v=CZ3wIuvmHeM
 		- importance of await/async?
 		- in-memory TestServer
 	- asp.net core mvc
