@@ -6,6 +6,10 @@
 	- f2f interviews w/ technical test
 		- https://www.dailycodingproblem.com/blog/how-to-solve-a-hard-programming-interview-question/
 		- https://www.reddit.com/r/learnprogramming/comments/8dmxpm/whats_the_best_way_to_become_very_good_at/
+	- google interviews
+		- https://www.youtube.com/watch?v=XKu_SEDAykw
+		- https://www.youtube.com/watch?v=IWvbPIYQPFM
+		- https://www.youtube.com/watch?v=uQdy914JRKQ
 ## Technical tests
 	- https://leetcode.com/
 	- https://www.testdome.com/tests/c-sharp-online-test/18
