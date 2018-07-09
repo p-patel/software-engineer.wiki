@@ -55,10 +55,6 @@
 			- facade
 			- CQRS
 				- https://martinfowler.com/bliki/CQRS.html
-	- git
-		- https://github.com/erlang/otp/wiki/Writing-good-commit-messages
-		- submodules
-			- 
 	- documentation
 		- Markdown
 ## Agile development
