@@ -90,7 +90,7 @@
 		- named / optional arguments - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments
 
 		- value/reference types
-			- semantics: copy by value, copy by refer
+			- semantics: copied by value, copy by reference
 			- https://www.infoworld.com/article/3043992/application-development/a-deep-dive-value-and-reference-types-in-net.html
 			- https://blogs.msdn.microsoft.com/ericlippert/2009/04/27/the-stack-is-an-implementation-detail-part-one/
 		- passing parameters by value/reference
