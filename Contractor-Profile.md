@@ -91,6 +91,7 @@
 
 		- value/reference types
 			- semantics: copied by value, copy by reference
+			- the real distinction between reference and value types is the on that's built into their names: For value types, operations such as assignment and passing as arguments results in the object's value being copied. For reference types, such operations create an additional reference to the original object.
 			- https://www.infoworld.com/article/3043992/application-development/a-deep-dive-value-and-reference-types-in-net.html
 			- https://blogs.msdn.microsoft.com/ericlippert/2009/04/27/the-stack-is-an-implementation-detail-part-one/
 		- passing parameters by value/reference
