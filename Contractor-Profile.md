@@ -105,8 +105,6 @@
 		- public double Calculate(Func<double, double>) - Func parameter
 
 	- asp.net mvc
-		- architecture
-			- n-tier architecture
 		- model binding
 			- https://odetocode.com/Blogs/scott/archive/2009/04/27/6-tips-for-asp-net-mvc-model-binding.aspx
 		- debugging / logging tools
@@ -115,18 +113,9 @@
 		- user management
 			- https://docs.microsoft.com/en-us/aspnet/mvc/overview/security/create-an-aspnet-mvc-5-web-app-with-email-confirmation-and-password-reset
 	- asp.net core
-		- architecture
-			- n-tier architecture
-			- onion architecture
-			- microservices
-				- https://www.youtube.com/watch?v=CZ3wIuvmHeM
-			- https://www.youtube.com/watch?v=dC9vdQkU-xI
 		- importance of await/async?
 		- in-memory TestServer
 	- asp.net core mvc
-		- architecture
-			- n-tier architecture
-			- onion architecture
 		- razor pages
 			- https://weblogs.asp.net/scottgu/asp-net-mvc-3-razor-s-and-lt-text-gt-syntax
 			- weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx
