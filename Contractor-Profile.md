@@ -90,8 +90,11 @@
 		- named / optional arguments - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments
 
 		- value/reference types
+			- semantics: copy by value, copy by refer
 			- https://www.infoworld.com/article/3043992/application-development/a-deep-dive-value-and-reference-types-in-net.html
 			- https://blogs.msdn.microsoft.com/ericlippert/2009/04/27/the-stack-is-an-implementation-detail-part-one/
+		- passing parameters by value/reference
+			- semantics: a copy of the parameter is passed, address of parameter is passed
 		- type boxing/coercian
 		- modifiers - public, protected, private, internal public, internal protected, sealed, virtual, override, new
 			- https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/knowing-when-to-use-override-and-new-keywords
